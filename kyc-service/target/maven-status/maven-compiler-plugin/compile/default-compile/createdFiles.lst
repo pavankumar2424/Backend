@@ -1,0 +1,16 @@
+bank\kyc\repository\KycHistoryRepository.class
+bank\kyc\entity\KycRecord$Status.class
+bank\kyc\dto\KycDtos$EligibilityResponse.class
+bank\kyc\repository\KycRepository.class
+bank\kyc\dto\KycDtos$DecisionRequest.class
+bank\kyc\controller\KycController.class
+bank\kyc\controller\KycInternalController.class
+bank\kyc\entity\KycHistory.class
+bank\kyc\dto\KycDtos$Decision.class
+bank\kyc\dto\KycDtos.class
+bank\kyc\entity\KycRecord.class
+bank\kyc\dto\KycDtos$ApplicationResponse.class
+bank\kyc\KycApplication.class
+bank\kyc\dto\KycDtos$QueueItem.class
+bank\kyc\dto\KycDtos$ApplicationRequest.class
+bank\kyc\service\KycService.class
